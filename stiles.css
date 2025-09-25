@@ -1,0 +1,75 @@
+*{
+    box-sizing: border-box;
+    /*Az elem szélességébe beletartozik a pading és a border is */
+}
+
+header{
+    background-color: cadetblue;
+    grid-area:h;
+}
+nav{
+    background-color: blue;
+    grid-area:n;
+}
+article{
+    background-color: darkcyan;
+    grid-area:a;
+}
+footer{
+    background-color: darkseagreen;
+    grid-area:f;
+    text-align: center;
+    padding: 10px;
+}
+main{
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    background-color: dodgerblue;
+    grid-template-areas: 
+        "h h"
+        "n a"
+        "f f"
+    ;
+    max-width: 80%;
+    max-width: 1000px;
+    margin:0 auto;
+}
+
+body{
+    margin: 0;
+}
+nav li{
+    list-style-type: none;
+    color: blanchedalmond;
+}
+nav a{
+    text-decoration: none;
+}
+nav ul{
+    padding-left: 0;
+    background-color: blueviolet;
+    margin: 3px;
+    padding: 5px;
+}
+
+nav li:hover{
+    background-color: darkslategrey;
+}
+nav li:hover a{
+    color: lightseagreen;
+}
+
+@media screen and (max-width: 600px) {
+   
+   main{
+    max-width: 80px;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+        "h"
+        "n"
+        "f"
+    ;
+   }
+}
